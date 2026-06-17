@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KickStream - O seu futebol ao vivo</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- AWS SDK para JavaScript -->
+    <script src="https://sdk.amazonaws.com/js/aws-sdk-2.1400.0.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">KickStream</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>Catálogo de Jogos</h2>
+        
+        <div class="filter-section">
+            <label for="campeonato-filter">Filtrar por Campeonato:</label>
+            <!-- Menu suspenso para o filtro -->
+            <select id="campeonato-filter" onchange="filtrarJogos()">
+                <option value="Todos">Todos</option>
+                <option value="MLG Major Columbus 2016">MLG Major 2016</option>
+                <option value="ESL One Cologne 2016">ESL Cologne 2016</option>
+                <option value="Valorant Champions 2022">Valorant Champions</option>
+                <option value="Worlds 2022 (LoL)">Worlds 2022</option>
+            </select>
+        </div>
+
+        <div id="games-grid" class="grid">
+            <!-- Os cards serão injetados aqui pelo JavaScript -->
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
